@@ -63,3 +63,37 @@ The R implementation is maintained separately. Obtain source data from the publi
 - 美国环保署 *AirData* 县级 AQI 年度汇总。 [数据下载存档](https://aqs.epa.gov/aqsweb/airdata/download_files.html) · [文件说明](https://aqs.epa.gov/aqsweb/airdata/FileFormats.html)
 
 R 分析实现单独维护。请从发布机构获取原始数据，并遵守相应的使用条款。
+
+---
+
+### 專案概述
+
+本研究使用 R 分析美國縣級觀察性資料，探討過早死亡與社會經濟、健康行為及空氣品質指標之間的關聯。研究結果變項為經年齡標準化的 75 歲前潛在壽命損失率（YPLL-75），單位為每 10 萬人口損失的潛在壽命年數。
+
+### 資料與分析
+
+1. **整合資料。** 將 2018 年發布的 County Health Rankings 資料與美國環境保護署（EPA）2018 年縣級空氣品質指數（AQI）年度彙總資料進行配對。健康資料以五位數 FIPS 代碼識別各縣。由於 EPA 彙總資料缺少 FIPS 代碼，因此以統一格式後的州名和縣名配對。
+2. **選定分析樣本。** 將模型所需變項齊全的縣納入各模型共用的分析樣本，並以描述統計和探索性圖表檢視縣級資料。
+3. **估計並檢查關聯。** 使用多元線性迴歸，在控制各模型的共變項後估計關聯。透過迴歸診斷檢查殘差特性與共線性，再以敏感度分析比較不同的模型設定。
+
+![縣級資料整合流程，涵蓋資料來源、縣級配對、完整觀測篩選及迴歸分析](assets/diagrams/data-integration-workflow.svg)
+
+### 主要研究結果
+
+2018 年發布的 County Health Rankings 資料共有 **3,142** 筆縣級紀錄，其中 **1,002** 筆配對到 EPA 縣級彙總資料，**980** 筆具備主迴歸模型所需的完整變項。
+
+![縣級樣本篩選流程，從 3,142 筆健康紀錄、1,002 筆 EPA 配對紀錄到 980 筆完整迴歸觀測](assets/figures/county-sample-selection.png)
+
+使用歷史資料匯出檔擬合的主多元線性迴歸模型，**調整後 R² 為 0.645**。這項指標反映模型對樣本內 980 個縣 YPLL-75 觀測值的配適程度。
+
+### 統計解讀與研究限制
+
+2018 年發布的健康資料中，死亡指標涵蓋 2014–2016 年。EPA 彙總資料涵蓋 2018 年。環境指標統計有監測資料的日期中，由 PM2.5 決定 AQI 的天數。這反映監測及空氣品質狀況，無法用來衡量 PM2.5 濃度或個人暴露程度。監測涵蓋範圍不完整、縣級紀錄未能配對，以及只納入完整觀測值，都可能限制樣本對全美各縣的代表性。縣級觀察性關聯無法確立因果關係，也無法據此推論個人情況。
+
+### 資料來源與使用條款
+
+- 威斯康辛大學人口健康研究所，*County Health Rankings & Roadmaps*。[CHR&R 首頁](https://www.countyhealthrankings.org/) · [歷史版本與資料文件](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation/national-data-documentation-2010-2023) · [過早死亡指標](https://www.countyhealthrankings.org/health-data/population-health-and-well-being/length-of-life/life-span/premature-death) · [使用條款](https://www.countyhealthrankings.org/terms-use)
+- 美國環境保護署 *AirData* 縣級 AQI 年度彙總。[資料下載存檔](https://aqs.epa.gov/aqsweb/airdata/download_files.html) · [檔案說明](https://aqs.epa.gov/aqsweb/airdata/FileFormats.html)
+
+R 分析程式另行維護。請向發布機構取得原始資料，並遵守適用的使用條款。
+
