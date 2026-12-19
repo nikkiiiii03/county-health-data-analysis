@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="500" viewBox="0 0 1160 500" role="img" aria-labelledby="workflow-title workflow-desc">
+  <title id="workflow-title">County health and air quality workflow</title>
+  <desc id="workflow-desc">The 2018 County Health Rankings release and the EPA 2018 county AQI summary are linked by standardized state and county names. A shared complete-case sample is used in multiple linear regression, regression diagnostics, and sensitivity analysis.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#547082" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1160" height="500" rx="20" fill="#f3f7f9"/>
+  <path d="M38 100 H1122" stroke="#d3e1e8"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#173349">
+    <text x="40" y="58" font-size="33" font-weight="700">County health and air quality workflow</text>
+    <g fill="#315669" font-size="17" font-weight="700" letter-spacing=".3">
+      <text x="40" y="142">Source data</text>
+      <text x="422" y="142">Data integration</text>
+      <text x="820" y="142">Statistical analysis</text>
+    </g>
+
+    <g stroke="#547082" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M340 228 H370 Q382 228 382 240 V286"/>
+      <path d="M340 365 H370 Q382 365 382 353 V308"/>
+      <path d="M382 286 V308 M382 297 H412" marker-end="url(#arrow)"/>
+      <path d="M738 297 H769 Q782 297 782 284 V241 Q782 228 795 228 H810" marker-end="url(#arrow)"/>
+      <path d="M970 289 V311" marker-end="url(#arrow)"/>
+    </g>
+
+    <g stroke-width="1.4">
+      <rect x="38" y="172" width="302" height="112" rx="12" fill="#ffffff" stroke="#c0d3de"/>
+      <rect x="38" y="309" width="302" height="112" rx="12" fill="#ffffff" stroke="#c0d3de"/>
+      <rect x="422" y="224" width="316" height="146" rx="12" fill="#e6f3f2" stroke="#8dbab8"/>
+      <rect x="820" y="172" width="302" height="112" rx="12" fill="#ffffff" stroke="#c0d3de"/>
+      <rect x="820" y="320" width="302" height="112" rx="12" fill="#173349" stroke="#173349"/>
+    </g>
+
+    <g font-size="20" font-weight="700">
+      <text x="58" y="208">County Health Rankings</text>
+      <text x="58" y="345">EPA AirData</text>
+      <text x="442" y="260" fill="#184e51">County record linkage</text>
+      <text x="840" y="208">Complete cases</text>
+      <text x="840" y="356" fill="#ffffff">Multiple linear regression</text>
+    </g>
+    <g font-size="16" fill="#344e60">
+      <text x="58" y="239">2018 release</text>
+      <text x="58" y="261">Health and population measures</text>
+      <text x="58" y="376">2018 annual county AQI summary</text>
+      <text x="58" y="398">Air quality indicators</text>
+      <text x="442" y="292">Standardize state and county names</text>
+      <text x="442" y="316">Link by the standardized names</text>
+      <text x="442" y="340">Retain FIPS as the health data ID</text>
+      <text x="840" y="239">Screen for missing model inputs</text>
+      <text x="840" y="261">Use a shared analysis sample</text>
+      <text x="840" y="387" fill="#e0eef5">Regression diagnostics</text>
+      <text x="840" y="409" fill="#e0eef5">Sensitivity analysis</text>
+    </g>
+  </g>
+</svg>
