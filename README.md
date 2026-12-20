@@ -1,5 +1,8 @@
 # County-Level Premature Mortality Analysis in the United States | 美国县级过早死亡率分析
 
+[English](#english) | [简体中文](#简体中文) | [繁體中文](#繁體中文)
+
+## English
 ### Overview
 
 This county-level observational study used R to examine associations between premature mortality and socioeconomic, health behavior, and air quality indicators in the United States. The outcome was the age-adjusted rate of years of potential life lost before age 75 (YPLL-75), measured in years lost per 100,000 people.
@@ -32,7 +35,7 @@ The mortality measure in the 2018 health data release covers 2014–2016, while 
 The R implementation is maintained separately. Obtain source data from the publishers and follow their terms of use.
 
 ---
-
+## 简体中文
 ### 项目概述
 
 本研究使用 R 分析美国县级观察性数据，考察过早死亡与社会经济、健康行为及空气质量指标之间的关联。因变量为经年龄标准化的 75 岁前潜在寿命损失率（YPLL-75），单位为每 10 万人口损失的潜在寿命年数。
@@ -65,7 +68,7 @@ The R implementation is maintained separately. Obtain source data from the publi
 R 分析实现单独维护。请从发布机构获取原始数据，并遵守相应的使用条款。
 
 ---
-
+## 繁體中文
 ### 專案概述
 
 本研究使用 R 分析美國縣級觀察性資料，探討過早死亡與社會經濟、健康行為及空氣品質指標之間的關聯。研究結果變項為經年齡標準化的 75 歲前潛在壽命損失率（YPLL-75），單位為每 10 萬人口損失的潛在壽命年數。
